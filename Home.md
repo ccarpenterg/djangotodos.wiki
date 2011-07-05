@@ -39,7 +39,7 @@ But in the case of Django there's no way to directly implement a function to han
         return methods[request.method](request, item_id)
 ```
 
-In order to point the collection to the Django app I've removed the backbone-localstorage.js file dependency and mapped the collection to the url ```/todos``` ([todos.js](https://github.com/ccarpenterg/todolist/blob/master/js/todos.js)).
+In order to point the collection to the Django app I've removed the backbone-localstorage.js file dependency and mapped the collection to the url ```/todos```:
 
 ```js
 window.TodoList = Backbone.Collection.extend({
@@ -87,7 +87,7 @@ class Todo(models.Model):
 	return todo
 ```
 
-And a persistent cookie is set and the TodoList's key is used as the value. So the user can only access her todos and can view them in the future :
+A persistent cookie is set and the TodoList's key is used as the value. So the user can only access her todos and can view them in the future :
 
 ```python
 def index(request):
