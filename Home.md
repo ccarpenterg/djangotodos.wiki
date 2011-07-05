@@ -15,6 +15,7 @@ From the Backbone.js documentation:
 
 But in the case of Django there's no way to directly implement a function to handle the corresponding HTTP method (or perhaps I couldn't find one). So in order of avoiding too many if's I've created a dictionary (method) with the HTTP methods (key) and the corresponding function (value). When the restful function is called it returns the corresponding function by getting one of the dictionary values with [request.method](https://docs.djangoproject.com/en/1.1/ref/request-response/#django.http.HttpRequest.method) as the key.
 
+```python
     def get(request, item_id):
         ...
 
@@ -36,6 +37,7 @@ But in the case of Django there's no way to directly implement a function to han
 
     def restful(request, item_id):
         return methods[request.method](request, item_id)
+```
 
 In order to point the collection to the [GAE Datastore](http://code.google.com/appengine/docs/python/datastore/) I've removed the backbone-localstorage.js file dependency and mapped the collection to the url ```/todos``` ([todos.js](https://github.com/ccarpenterg/todolist/blob/master/js/todos.js)).
 
