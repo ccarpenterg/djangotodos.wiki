@@ -26,6 +26,7 @@ But in the case of Django there's no way to directly implement a function to han
 
     def delete(request, item_id):
         ...
+
     methods = {
            'GET': get,
            'POST': post,
