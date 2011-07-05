@@ -36,3 +36,17 @@ But in the case of Django there's no way to directly implement a function to han
 
     def restful(request, item_id):
         return methods[request.method](request, item_id)
+
+In order to point the collection to the [GAE Datastore](http://code.google.com/appengine/docs/python/datastore/) I've removed the backbone-localstorage.js file dependency and mapped the collection to the url ```/todos``` ([todos.js](https://github.com/ccarpenterg/todolist/blob/master/js/todos.js)).
+
+```js
+window.TodoList = Backbone.Collection.extend({
+
+    // Reference to this collection's model.
+    model: Todo,
+
+    // Save all of the todo items under the `"todos"` namespace.
+    //localStorage: new Store("todos"),
+
+    url: '/todos',
+```
