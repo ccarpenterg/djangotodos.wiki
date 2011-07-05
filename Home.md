@@ -13,7 +13,7 @@ From the Backbone.js documentation:
 - **update -> PUT** /collection/id
 - **delete -> DELETE** /collection/id
 
-But in the case of Django there's no way to directly implement a function to handle the corresponding HTTP method (or perhaps I couldn't find one). So in order of avoiding too many if's I've created a dictionary (method) with the HTTP methods (key) and the corresponding function (value). When the restful function is called it returns the corresponding function by getting one of the dictionary values with request.method as the key.
+But in the case of Django there's no way to directly implement a function to handle the corresponding HTTP method (or perhaps I couldn't find one). So in order of avoiding too many if's I've created a dictionary (method) with the HTTP methods (key) and the corresponding function (value). When the restful function is called it returns the corresponding function by getting one of the dictionary values with [request.method](https://docs.djangoproject.com/en/1.1/ref/request-response/#django.http.HttpRequest.method) as the key.
 
     def get(request, item_id):
         ...
