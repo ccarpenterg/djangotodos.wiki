@@ -2,7 +2,7 @@
 
 ***
 
-This is the first time I use Django so I wanted to develop some small app. Previously I had created a backend for the Backbone.js todos example upon Google App Engine so I decided to do the same thing but with Django.
+This is the first time I use Django so I wanted to develop a small app. Previously I had created a backend for the Backbone.js todos example upon Google App Engine so I decided to do the same thing but with Django.
 
 The main task is to develop a RESTful handler to support the [Backbone.js RESTful JSON interface](http://documentcloud.github.com/backbone/#Sync).
 
@@ -13,7 +13,7 @@ From the Backbone.js documentation:
 - **update -> PUT** /collection/id
 - **delete -> DELETE** /collection/id
 
-But in the case of Django there's no way to directly implement a function to handle the corresponding HTTP method (or perhaps I couldn't find one). So in order of avoiding too many if's I've created a dictionary (method) with the HTTP methods (key) and the corresponding function (value). When the restful function is called it returns the corresponding function by getting one of the dictionary values with [request.method](https://docs.djangoproject.com/en/1.1/ref/request-response/#django.http.HttpRequest.method) as the key.
+But in the case of Django there's no way to directly implement a function to handle the corresponding HTTP method (or perhaps I couldn't find one). So in order to avoid too many if's I've created a dictionary (method) with the HTTP methods (key) and the corresponding function (value). When the restful function is called it returns the corresponding function by getting one of the dictionary values with [request.method](https://docs.djangoproject.com/en/1.1/ref/request-response/#django.http.HttpRequest.method) as the key.
 
 ```python
     def get(request, item_id):
@@ -105,3 +105,5 @@ def index(request):
     response.write(template.render(context))
     return response
 ```
+
+Working demo: http://200.119.238.173
