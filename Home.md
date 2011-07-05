@@ -52,3 +52,14 @@ window.TodoList = Backbone.Collection.extend({
 
     url: '/todos',
 ```
+
+Then I mapped the url to the restful function:
+
+```python
+urlpatterns = patterns('',
+    (r'^$', 'items.views.index'),
+    (r'^todos\/?(?P<item_id>\d*)$', 'items.views.restful'),
+    (r'^static/(?P<path>.*)$', 'django.views.static.serve', {'document_root': '/home/django/todos/items/static/'}),
+    (r'^admin/', include(admin.site.urls)),
+)
+```
