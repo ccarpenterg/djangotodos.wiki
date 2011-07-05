@@ -13,7 +13,7 @@ From the Backbone.js documentation:
 - **update -> PUT** /collection/id
 - **delete -> DELETE** /collection/id
 
-But in the case of Django there's no way to directly implement a function to handle the corresponding HTTP method (or perhaps I couldn't find out).
+But in the case of Django there's no way to directly implement a function to handle the corresponding HTTP method (or perhaps I couldn't find one). So in order of avoiding too many if's I've created a dictionary with the HTTP methods (key) and the corresponding function (value).
 
     def get(request, item_id):
         ...
