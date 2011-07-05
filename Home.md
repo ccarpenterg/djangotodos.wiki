@@ -2,4 +2,4 @@
 
 ***
 
-
+This is the first time I use Django so I wanted to develop some small app. Previously I had created a backend for the Backbone.js todos example upon Google App Engine so I decided to do the same thing but with Django.
