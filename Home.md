@@ -12,3 +12,5 @@ From the Backbone.js documentation:
 - **create -> POST** /collection
 - **update -> PUT** /collection/id
 - **delete -> DELETE** /collection/id
+
+But in the case of Django there's no way to directly implement a function to handle the corresponding HTTP method (or perhaps I couldn't find out).
