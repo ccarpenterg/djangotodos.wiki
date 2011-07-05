@@ -15,9 +15,23 @@ From the Backbone.js documentation:
 
 But in the case of Django there's no way to directly implement a function to handle the corresponding HTTP method (or perhaps I couldn't find out).
 
+    def get(request, item_id):
+        ...
+
+    def post(request, item_id):
+        ...
+
+    def put(request, item_id):
+        ...
+
+    def delete(request, item_id):
+        ...
     methods = {
            'GET': get,
            'POST': post,
            'PUT': put,
            'DELETE': delete
              }
+
+    def restful(request, item_id):
+        return methods[request.method](request, item_id)
