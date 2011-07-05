@@ -65,7 +65,7 @@ urlpatterns = patterns('',
 )
 ```
 
-Models api:
+I've created the database structures with the Models api (you have to run the syncdb command):
 
 ```python
 class TodoList(models.Model):
@@ -85,4 +85,23 @@ class Todo(models.Model):
 	    'done': self.done
 	    }
 	return todo
+```
+
+And a persistent cookie is set and the TodoList's key is used as the value. So the user can only access her todos and can view them in the future :
+
+```python
+def index(request):
+    response = HttpResponse()
+    if 'todos' not in request.COOKIES:
+	todolist = TodoList()
+	todolist.save()
+	cookie = Cookie.SimpleCookie()
+	cookie['todos'] = todolist.id
+	cookie['todos']['expires'] = datetime(2014, 1, 1).strftime('%a, %d %b %Y %H:%M:%S')
+	cookie['todos']['path'] ='/'
+	response['Set-Cookie'] = cookie['todos'].OutputString()
+    template = loader.get_template('index.html')
+    context = Context({'x': 'x'})
+    response.write(template.render(context))
+    return response
 ```
