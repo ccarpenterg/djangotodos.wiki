@@ -106,4 +106,4 @@ def index(request):
     return response
 ```
 
-Working demo: http://200.119.238.173
+Working demo: http://190.96.32.6/
