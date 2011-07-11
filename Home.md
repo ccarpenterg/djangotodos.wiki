@@ -105,5 +105,3 @@ def index(request):
     response.write(template.render(context))
     return response
 ```
-
-Working demo: http://190.96.32.6/
