@@ -105,5 +105,3 @@ def index(request):
     response.write(template.render(context))
     return response
 ```
-
-Backbone.js is a frontend JavaScript framework meant for building complex applications. It provides a Model/View pattern for organizing code. <a href="http://javascripttrainingcourses.com/JS/BackboneJS-Training" title="Backbone.JS Training in Chennai">Backbone.JS Training in Chennai</a>
