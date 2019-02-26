@@ -4,7 +4,7 @@
 
 This is the first time I use Django so I wanted to develop a small app to know the framework. [Previously](https://github.com/ccarpenterg/todolist/wiki) I had created a backend for the [Backbone.js todos example](https://backbonejs.org/examples/todos/index.html) upon Google App Engine so I decided to do the same thing but with Django.
 
-The main task is to develop a RESTful handler to support the [Backbone.js RESTful JSON interface](http://documentcloud.github.com/backbone/#Sync).
+The main task is to develop a RESTful handler to support the [Backbone.js RESTful JSON interface](https://backbonejs.org/#Sync).
 
 From the Backbone.js documentation:
 
