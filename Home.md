@@ -1,4 +1,4 @@
-![Backbone.js](http://documentcloud.github.com/backbone/docs/images/backbone.png) ![Django](http://upload.wikimedia.org/wikipedia/commons/7/75/Django_logo.svg)
+![Backbone.js](https://backbonejs.org/docs/images/backbone.png) ![Django](http://upload.wikimedia.org/wikipedia/commons/7/75/Django_logo.svg)
 
 ***
 
